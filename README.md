@@ -29,6 +29,16 @@ A simple module for [FoundryVTT](https://foundryvtt.com/) that adds a configurab
 1. As a GM, press the configured hotkey (default: ` backtick) to close open image popouts on all player screens.
 2. The module will automatically close any open image popouts or journal sheet popouts.
 
+### Macro / API
+
+You can also close popouts from a macro (for example, to drag onto the hotbar or link from a journal). Create a **Script** macro with:
+
+```javascript
+ClosePlayerArt.closeImagePopout();
+```
+
+The same function is available at `game.modules.get("close-player-art").api.closeImagePopout()`. When run by a GM it closes popouts on all player screens; when run by a player it only closes their own.
+
 ## Configuration
 
 You can change the default hotkey in the module settings:

@@ -13,7 +13,7 @@
   "readme": "https://raw.githubusercontent.com/gsimon2/close-player-art/main/README.md",
   "bugs": "https://github.com/gsimon2/close-player-art/issues",
   "changelog": "https://github.com/gsimon2/close-player-art/releases",
-  "version": "1.1.4",
+  "version": "1.2.0",
   "esmodules": [
     "scripts/main.js"
   ],
@@ -26,11 +26,12 @@
     }
   ],
   "socket": true,
-  "manifest": "https://github.com/gsimon2/close-player-art/releases//download/1.1.4/module.json",
-  "download": "https://github.com/gsimon2/close-player-art/releases/download/1.1.4/module.zip",
+  "manifest": "https://github.com/gsimon2/close-player-art/releases//download/1.2.0/module.json",
+  "download": "https://github.com/gsimon2/close-player-art/releases/download/1.2.0/module.zip",
   "id": "close-player-art",
   "compatibility": {
     "minimum": "10",
-    "verified": "12.330"
-  }
+    "verified": "13.345"
+  },
+  "flags": {}
 }
