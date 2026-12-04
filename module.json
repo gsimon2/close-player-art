@@ -26,12 +26,12 @@
     }
   ],
   "socket": true,
-  "manifest": "https://github.com/gsimon2/close-player-art/releases//download/1.2.0/module.json",
+  "manifest": "https://github.com/gsimon2/close-player-art/releases/download/1.2.0/module.json",
   "download": "https://github.com/gsimon2/close-player-art/releases/download/1.2.0/module.zip",
   "id": "close-player-art",
   "compatibility": {
     "minimum": "10",
-    "verified": "13.345"
+    "verified": "14.371"
   },
   "flags": {}
 }

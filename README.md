@@ -50,7 +50,7 @@ You can change the default hotkey in the module settings:
 ## Compatibility
 
 - Minimum Foundry VTT version: 10.0
-- Verified Foundry VTT version: 12.330
+- Verified Foundry VTT version: 14.371
 
 ## Support
 
