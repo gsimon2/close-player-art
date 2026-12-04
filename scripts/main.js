@@ -5,7 +5,7 @@ const socketName = `module.${constants.modName}`;
 
 const closeImagePopout = () => {
    const imagePopout = document.querySelector(
-      '.image-popout button[data-action="close"'
+      '.image-popout button[data-action="close"]'
    );
    if (imagePopout) {
       imagePopout.click();
@@ -25,8 +25,28 @@ const closeImagePopout = () => {
    }
 };
 
+// Closes the open image popout for the GM and on every player's screen.
+// Non-GM users can only close their own popout.
+const closeForAll = () => {
+   closeImagePopout();
+   if (game.user.isGM === true) {
+      game.socket.emit(socketName);
+   }
+};
+
+// Public API, usable from macros:
+//   ClosePlayerArt.closeImagePopout();
+//   game.modules.get("close-player-art").api.closeImagePopout();
+export class ClosePlayerArt {
+   static closeImagePopout() {
+      closeForAll();
+   }
+}
+
 Hooks.on("init", () => {
    registerSettings();
+   globalThis.ClosePlayerArt = ClosePlayerArt;
+   game.modules.get(constants.modName).api = ClosePlayerArt;
 });
 
 Hooks.on("ready", () => {
@@ -37,8 +57,7 @@ Hooks.on("ready", () => {
             e.target.tagName.toUpperCase() != "INPUT" &&
             e.target.tagName.toUpperCase() != "TEXTAREA"
          ) {
-            closeImagePopout();
-            game.socket.emit(socketName);
+            closeForAll();
          }
       });
    }
